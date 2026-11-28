@@ -12,4 +12,3 @@
 <p align="center"> $\color{#4365B3}{\textsf{I will sometimes move away from cud-pile for reasons, dont take it personally!}}$<br>
 <p align="center"> $\color{#4365B3}{\textsf{I also love my friends!!! Other fictkins int, doubles too!}}$<br>
 <p align="center"> $\color{#4365B3}{\textsf{If youre wondering if Im a yumeshipper, not really, more of a fictkin w comf characters!!}}$<br>
-<p align="center"> $\color{#4365B3}{\textsf{Fllow my twitter! I will be posting phighting related art and some other stuff I suppose!}}$<br>
