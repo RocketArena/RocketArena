@@ -6,7 +6,7 @@
 
 <p align="center">﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br> 
 
-<img align="left" src="https://github.com/user-attachments/assets/92770ff6-4f7a-49a0-9869-01394cfeec24" width="40%">
+<img align="left" src="https://github.com/user-attachments/assets/92770ff6-4f7a-49a0-9869-01394cfeec24" width="30%">
 <br>
 <br>
 <br>
