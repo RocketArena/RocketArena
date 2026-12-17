@@ -9,8 +9,6 @@
 <img align="left" src="https://github.com/user-attachments/assets/92770ff6-4f7a-49a0-9869-01394cfeec24" width="30%">
 <br>
 <br>
-<br>
-<br>
 <p align="center"> $\color{#4365B3}{\textsf{HEYAAA!}}$<br>
 $\color{#4365B3}{\textsf{ Feel Free to c*h with me unless my name says otherwise.}}$<br> <br>
 <br>
