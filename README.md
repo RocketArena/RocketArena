@@ -25,7 +25,6 @@ $\color{#4365B3}{\textsf{ Feel Free to c*h with me unless my name says otherwise
 <br>
  $\color{#12487a}{\textsf{Always in phighting area or out bakery unless in other places with friends.}}$<br>
 <br>
- $\color{#0a3a66}{\textsf{Certified with traditional rough sketch animation and traditional line art animation}}$<br>
 
 
 <br clear="left"/>
