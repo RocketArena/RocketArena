@@ -33,6 +33,7 @@ $\color{#4365B3}{\textsf{ Feel Free to c*h with me unless my name says otherwise
 <p align="center">﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br> 
 
 <img width="1000" height="400" alt="IMG_0634" src="https://github.com/user-attachments/assets/2ab52e74-13cf-42f5-91ca-f5833e60ef91" /><br>
+ [![Typing SVG](https://readme-typing-svg.demolab.com?font=Kavoon&size=15&pause=1000&color=285092&background=2709FF00&width=435&lines=%22Just...+don't+do+anything+stupid%2C+alright%3F%22)](https://git.io/typing-svg) <br> 
 
 <p align="center">﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br> 
 
