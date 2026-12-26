@@ -4,7 +4,7 @@
 
 <p align="center">﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br> 
 
-<p align="center">        💥      <a href="https://eagerrocketeer.atabook.org/">ata</a>  💥  <a href="https://suddenrocket.straw.page">Strawpagee</a>  💥  <a href="https://colormytree.me/2026/01M980V5VVM7G1FPTJ7FKYD1CZ">decomytree</a>  💥   <br>
+<p align="center">        💥      <a href="https://eagerrocketeer.atabook.org/">ata</a>  💥  <a href="https://suddenrocket.straw.page">Strawpagee</a>  💥  Tysm for those who signed my tree!  💥   <br>
 
 <p align="center">﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br> 
 
